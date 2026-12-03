@@ -1,0 +1,28 @@
+@media (width > 768px) {
+  .burger {
+    display: none;
+  }
+}
+
+@media (width <= 768px) {
+  .burger {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: var(--layer-3);
+  }
+
+  /* эффект выравнивания заметен */
+
+  .burger__icon-menu,
+  .burger--open .burger__icon-cross {
+    display: block;
+  }
+
+  .burger__icon-cross,
+  .burger--open .burger__icon-menu {
+    display: none;
+  }
+  /* механизм замены одной иконки на другую в одном svg элементе (разные use) при модификаторе --open */
+}

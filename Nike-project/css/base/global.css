@@ -1,0 +1,31 @@
+.page {
+  font-family: var(--font-family);
+  font-weight: 400;
+  color: var(--main-color);
+}
+
+.page__body {
+  min-width: 375px;
+  /* Для адаптива */
+  background-color: var(--bg-color);
+}
+
+.container {
+    width: min(var(--container-width), 100% - var(--container-padding) * 2);
+    /* min() выбирает наименьшее из переданных значений (удобно для ограничения максимального размера). */
+    margin-inline: auto;
+    /* центрирование в центр страницы */
+}
+
+.logo {
+    width: 50px;
+    height: 20px;
+}
+
+
+a:focus-visible, button:focus-visible {
+  outline: 1px solid var(--accent-color);
+  outline-offset: 2px;
+  border-radius: 3px;
+
+}
