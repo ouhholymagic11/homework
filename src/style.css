@@ -150,6 +150,10 @@ body.overflow {
     gap: 20px;
 }
 
+.content__list-title {
+    padding-block: 10px; 
+}
+
 
 
 .content__list-item  {
