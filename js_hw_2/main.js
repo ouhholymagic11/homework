@@ -111,7 +111,7 @@ if (parcelType !== "Стандарт" && parcelType !== "Экспресс" && pa
 }
 
 let parcelValue = parcelWeight < 1 ? 5
-    : 1 < parcelWeight <= 5 ? 10
+    : 1 < parcelWeight && parcelWeight <= 5 ? 10
     : parcelWeight > 5 ? 15 
     : "Неизвестен вес посылки"
 
