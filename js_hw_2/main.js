@@ -52,8 +52,8 @@ switch (true) {
 //     то выведите сообщение "Доступ разрешен", иначе — "Доступ запрещен".
 // 3. Используйте prompt для ввода имени пользователя и пароля.
 
-// let username = prompt("Введите имя пользователя");
-// let password = prompt("Введите пароль");
+let username = prompt("Введите имя пользователя");
+let password = prompt("Введите пароль");
 
 if ((username == "admin" || username == "user") && (password == "123456")) {
     console.log("Доступ разрешён");
