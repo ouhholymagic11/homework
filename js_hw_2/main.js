@@ -30,7 +30,7 @@ console.log(discount);
 
 
 switch (true) {
-    case age < 18:
+    case age <= 18:
         console.log("Скидка 10%");
         break;
     case 18 < age && age <= 65:
@@ -110,7 +110,7 @@ if (parcelType !== "Стандарт" && parcelType !== "Экспресс" && pa
     alert("Неверный тип доставки");
 }
 
-let parcelValue = parcelWeight < 1 ? 5
+let parcelValue = parcelWeight <= 1 ? 5
     : 1 < parcelWeight && parcelWeight <= 5 ? 10
     : parcelWeight > 5 ? 15 
     : "Неизвестен вес посылки"
